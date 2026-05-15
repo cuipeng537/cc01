@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python E:\\\\CC\\\\CC-01\\\\pomodoro.py)",
+      "PowerShell(Add-Type -AssemblyName System.Drawing; $img = [System.Drawing.Image]::FromFile\\(\"d:\\\\图片\\\\飞书云文档创建视频课程方案 \\(2\\).png\"\\); Write-Host \"Width: $\\($img.Width\\), Height: $\\($img.Height\\), PixelFormat: $\\($img.PixelFormat\\)\"; $img.Dispose\\(\\))",
+      "PowerShell(python -c \"from PIL import Image; print\\('Pillow available'\\)\" 2>$null; if \\($?\\) { \"Yes\" } else { \"No\" })",
+      "PowerShell(winget search *)",
+      "PowerShell(winget install *)"
+    ]
+  }
+}
